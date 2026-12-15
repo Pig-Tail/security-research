@@ -19,6 +19,7 @@ none perform any destructive or persistent action.
 | [GHSA-f5m5-jfmq-ghpx](GHSA-f5m5-jfmq-ghpx-NetCoreToolService/) | SteeltoeOSS/NetCoreToolService | Unauthenticated RCE via argument injection into 'dotnet new' (CWE-88) | Critical | ✅ runnable |
 | [CVE-2026-73854](CVE-2026-73854-egroupware/) | egroupware | Authorization bypass via api./about. menuaction prefix → pri (CWE-863/CWE-306) | Critical | ✅ runnable |
 | [CVE-2026-77312](CVE-2026-77312-flyto-core/) | flyto-core | Arbitrary file write via unguarded data.*/file.* modules (in (CWE-22) | Critical | ✅ runnable |
+| [CVE-2026-151668](CVE-2026-151668-xwiki-pro-macros/) | xwikisas/xwiki-pro-macros | Stored XSS → guest RCE via unescaped color parameter in the but (CWE-87/CWE-157) | Critical | 📄 write-up |
 | [CVE-2026-78675](CVE-2026-78675-GitPython/) | GitPython | Arbitrary local file content disclosure via [include] direct (CWE-73/CWE-200) | High | ✅ runnable |
 | [CVE-2026-78677](CVE-2026-78677-GitPython/) | GitPython | clone_from()/clone() omit --separate-git-dir from unsafe_git (CWE-22/CWE-73) | High | ✅ runnable |
 | [CVE-2026-62263](CVE-2026-62263-OpenAM/) | OpenAM | OpenAM WebAuthn Java deserialization RCE via ObjectInputFilt (CWE-502) | High | 📄 write-up |
