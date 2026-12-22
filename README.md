@@ -45,7 +45,7 @@ none perform any destructive or persistent action.
 | [CVE-2026-58229](CVE-2026-58229-mint/) | mint | Unbounded HTTP/1 response-header and chunked-trailer accumul (CWE-770) | High | ✅ runnable |
 | [CVE-2026-61699](CVE-2026-61699-nebula-mesh/) | nebula-mesh | Certificate revocation is never enforced at the mesh: nebula (CWE-299/CWE-672) | High | 📄 write-up |
 | [CVE-2026-63202](CVE-2026-63202-netty-incubator-codec-ohttp/) | netty-incubator-codec-ohttp | BinaryHttpParser: Unauthenticated CPU-exhaustion DoS via inf (CWE-400/CWE-835) | High | ✅ runnable |
-| [GHSA-xjxh-mq5w-mpq6](GHSA-xjxh-mq5w-mpq6-nocodb/) | nocodb | Shared View Row Filter Bypass via Primary Key Lookup (CWE-639/CWE-863) | High | 📄 write-up |
+| [CVE-2026-130727](CVE-2026-130727-nocodb/) | nocodb | Shared View Row Filter Bypass via Primary Key Lookup (CWE-639/CWE-863) | High | 📄 write-up |
 | [CVE-2026-82659](CVE-2026-82659-nodemailer/) | nodemailer | Message-level raw option bypasses disableFileAccess/disableU (CWE-73/CWE-918) | High | ✅ runnable |
 | [CVE-2026-71315](CVE-2026-71315-nuxt/) | nuxt | Nuxt route rules silently dropped for mixed-case paths, bypa (CWE-178/CWE-863) | High | ✅ runnable |
 | [GHSA-6crf-vqpj-hvr4](GHSA-6crf-vqpj-hvr4-opencti/) | opencti | Unauthenticated resource exhaustion via pre-auth TAXII (CWE-400) | High | 📄 write-up |
@@ -98,7 +98,7 @@ none perform any destructive or persistent action.
 | [GHSA-mgcf-xgv7-5w4x](GHSA-mgcf-xgv7-5w4x-glpi-agent/) | glpi-agent | Collect task compiles server-controlled regular expression w (CWE-1333) | Low | 📄 write-up |
 | [GHSA-cwg9-jj5m-pq4q](GHSA-cwg9-jj5m-pq4q-glpi-agent/) | glpi-agent | Stored XSS via SNMP community/authprotocol credential fields (CWE-79) | Low | 📄 write-up |
 | [CVE-2026-67433](CVE-2026-67433-monitoring-plugins/) | monitoring-plugins | Symlink following in logfile legacy database migration (CWE-59/CWE-367) | Low | ✅ runnable |
-| [GHSA-wc2f-fvpv-c32r](GHSA-wc2f-fvpv-c32r-openemr/) | openemr | Active Debug Code in fax_view.php Discloses Web Server Group (CWE-200/CWE-489) | Low | 📄 write-up |
+| [CVE-2026-126490](CVE-2026-126490-openemr/) | openemr | Active Debug Code in fax_view.php Discloses Web Server Group (CWE-200/CWE-489) | Low | 📄 write-up |
 | [GHSA-m5p8-h274-f7w8](GHSA-m5p8-h274-f7w8-openproject/) | openproject | Content Security Policy img-src wildcard enables cross-origi (CWE-200) | Low | 📄 write-up |
 | [CVE-2026-76078](CVE-2026-76078-probo/) | probo | Broken access control in public e-signature API: any trust-c (CWE-639/CWE-862) | Low | 📄 write-up |
 | [CVE-2026-76080](CVE-2026-76080-probo/) | probo | Unauthenticated cross-tenant and hidden-item disclosure via  (CWE-284/CWE-639) | Low | 📄 write-up |
