@@ -24,6 +24,7 @@ none perform any destructive or persistent action.
 | [CVE-2026-62263](CVE-2026-62263-OpenAM/) | OpenAM | OpenAM WebAuthn Java deserialization RCE via ObjectInputFilt (CWE-502) | High | 📄 write-up |
 | [CVE-2026-75606](CVE-2026-75606-egroupware/) | egroupware | Authenticated SQL injection via col_filter string-key in Base (CWE-89) | High | ✅ runnable |
 | [CVE-2026-71859](CVE-2026-71859-egroupware/) | egroupware | Incomplete fix for GHSA-8737: eTemplate Widget::expand_name( (CWE-95/CWE-94) | High | ✅ runnable |
+| [CVE-2026-158970](CVE-2026-158970-egroupware/) | egroupware | Share-scope escape: `share.php/TOKEN/../` reads outside the sh (CWE-22/CWE-863) | High | ✅ runnable |
 | [CVE-2026-93537](CVE-2026-93537-fleet/) | fleet | Path traversal in Helm valuesFiles reads outside the bundle (CWE-22/CWE-200) | High | 📄 write-up |
 | [CVE-2026-93538](CVE-2026-93538-fleet/) | fleet | Cross-tenant BundleDeployment/Secret disclosure via spoofed (CWE-290/CWE-639/CWE-863) | High | 📄 write-up |
 | [CVE-2026-104615](CVE-2026-104615-fleet/) | fleet | Cluster identity takeover in Fleet cluster registration allo (CWE-290/CWE-639/CWE-863) | High | 📄 write-up |
